@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Aurelian | Personal Portfolio',
-  description: 'A modern and attractive portfolio for Aurelian, a creative developer and designer.',
+  title: 'Samuyal | Personal Portfolio',
+  description: 'A modern and attractive portfolio for Samuyal, a creative developer and designer.',
 };
 
 export default function RootLayout({

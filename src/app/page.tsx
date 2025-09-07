@@ -62,7 +62,7 @@ function Header() {
         <div className="mr-4 flex items-center">
           <a href="/" className="mr-6 flex items-center space-x-2">
             <PenTool className="h-6 w-6 text-primary" />
-            <span className="font-bold inline-block font-headline">Aurelian</span>
+            <span className="font-bold inline-block font-headline">Samuyal</span>
           </a>
         </div>
         <nav className="flex items-center space-x-6 text-sm font-medium ml-auto">
@@ -83,7 +83,7 @@ function HeroSection() {
           <div className="flex flex-col justify-center space-y-6">
             <div className="space-y-4">
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none font-headline">
-                Hi, I'm Aurelian
+                Hi, I'm Samuyal
               </h1>
               <p className="text-xl text-muted-foreground">
                 A Creative Developer & Designer
@@ -104,7 +104,7 @@ function HeroSection() {
             src="https://picsum.photos/1000/1000"
             width="1000"
             height="1000"
-            alt="Aurelian"
+            alt="Samuyal"
             data-ai-hint="person portrait"
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover sm:w-full lg:order-last shadow-lg"
           />
@@ -222,7 +222,7 @@ function Footer() {
     <footer className="border-t">
       <div className="container py-6 flex flex-col items-center justify-center gap-4 md:flex-row md:justify-between">
         <p className="text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Aurelian. All rights reserved.
+          &copy; {new Date().getFullYear()} Samuyal. All rights reserved.
         </p>
         <div className="flex items-center gap-4">
           <a href="#" aria-label="Github" className="text-muted-foreground hover:text-primary transition-colors"><Github className="h-5 w-5" /></a>
